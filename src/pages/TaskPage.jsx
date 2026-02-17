@@ -1,5 +1,6 @@
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { ChevronLeftIcon } from "lucide-react";
+import Title from "../components/Title";
 
 function TaskPage() {
     const navigate = useNavigate()
@@ -18,9 +19,9 @@ function TaskPage() {
                     <button onClick={onBackClick} className="absolute left-0 bottom-0 text-slate-100">
                         <ChevronLeftIcon />
                     </button>
-                    <h1 className="text-3xl font-bold  text-center text-slate-100">
+                    <Title>
                         Tasks Details
-                    </h1>
+                    </Title>
                 </div>
 
                 <div className="bg-slate-200 p-4 rounded-md">
