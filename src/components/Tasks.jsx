@@ -1,5 +1,6 @@
 import { CheckIcon, ChevronRightCircle, Trash2Icon } from "lucide-react"
 import { useNavigate } from "react-router-dom"
+import IconButton from "./IconButton";
 
 function Tasks({ tasks, onTaskClick, onDeleteTaskClick }) {
     const navigate = useNavigate()
@@ -24,8 +25,9 @@ function Tasks({ tasks, onTaskClick, onDeleteTaskClick }) {
                         {task.isCompleted && <CheckIcon />}
                         {task.title}
                     </button>
-                    <button className="bg-slate-400 rounded-md text-white" onClick={() => onDetailClick(task)}> <ChevronRightCircle /> </button>
-                    <button className="bg-slate-400 rounded-md text-white" > <Trash2Icon onClick={() => onDeleteTaskClick(task.id)} /> </button>
+
+                    <IconButton onClick={() => onDetailClick(task)}> <ChevronRightCircle /> </IconButton>
+                    <IconButton > <Trash2Icon onClick={() => onDeleteTaskClick(task.id)} /> </IconButton>
                 </li>
             ))
             }
